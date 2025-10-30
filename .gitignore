@@ -1,0 +1,29 @@
+# OS
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Visual Studio / VSCode
+.vscode/
+.vs/
+
+# Environment files
+.env
+*.env
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
